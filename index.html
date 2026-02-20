@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/typescript.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FleetPlayer | Ultra-Fast Video Experience</title>
+    <meta name="description" content="High-performance, lightweight JavaScript video player with MSE, HLS, and Web Workers." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <div class="player-container" id="fleet-player">
+        <video id="video-element" playsinline></video>
+        <div class="ui-overlay" id="ui-layer">
+          <!-- UI will be injected here -->
+        </div>
+      </div>
+      
+      <div class="demo-controls">
+        <input type="text" id="manifest-url" placeholder="Enter HLS Master Playlist URL (.m3u8)" value="https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8" />
+        <button id="load-btn">Load Stream</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
